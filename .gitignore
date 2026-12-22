@@ -53,3 +53,11 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Python virtual environment
+.venv/
+__pycache__/
+.env
+
+# Project files
+CLAUDE.md
